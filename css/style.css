@@ -1,1 +1,56 @@
-/* Här skrivs all din CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header,nav,section,footer{
+    border: 0.0625rem black solid; /* 1/16 = 0,0625*/
+    border-radius: 2rem ;
+}
+
+.container {
+    display: grid;
+    grid-template-rows: 14rem 9rem 1fr 9rem;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #DC3641;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    background-color: #FFFCD8;
+    display: flex; 
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1.25rem;
+    padding-left: 2rem;
+}
+
+nav button {
+    background-color: #336124;
+    color: #FFFCD8;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+}
+
+nav button:hover {
+    transform: scale(1.1);
+}
+
+section {
+    background-color: #FFFCD8;
+    padding: 2rem;
+}
+
+footer {
+    background-color: #DC3641;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

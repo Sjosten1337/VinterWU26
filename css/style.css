@@ -8,6 +8,7 @@ header,nav,section,footer{
     border: 0.0625rem black solid; /* 1/16 = 0,0625*/   
 }
 
+body{ color:hotpink;}
 .container {
     display: grid;
     grid-template-rows: 14rem 9rem 1fr 9rem;
@@ -43,6 +44,7 @@ nav button {
     width: 15rem;
     padding: 1rem 2rem;
     font-size: 1.8rem;
+    border-radius: 1rem;
 }
 
 nav button:hover {
@@ -55,9 +57,175 @@ section {
     border-color: black;
 }
 
+.RATATATAT {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 2rem;
+    min-height: 75rem;
+}
+
+.rubrik {
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.card-image{
+    background-color: aqua;
+    height: 10rem;
+    width: 100%;
+    margin-bottom: 1rem;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px 15px 0 0;
+}
+    
+.card {
+    background: white;
+    width: 23%;
+    height: 28rem;
+    margin: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 0.0625rem solid black;
+}
+.card-image {
+    background-color: aqua;
+    height: 12rem;
+    width: 100%;
+    margin-bottom: 1rem;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px 15px 0 0;
+}
+.card h2 {
+    padding: 0.5rem 1rem;
+}
+
+.card p {
+    padding: 0.5rem 1rem;
+}
+
+.card a {
+    background-color: #336124;
+    color: #FFFCD8;
+    padding: 0.8rem;
+    display: block;
+    text-align: center;
+    margin: 1rem;
+    text-decoration: none;
+    border-radius: 0.5rem;
+}
+
+.Bild1-Paranoid {
+    background-image: url(../img/kaviarbild.jpg);
+}
+
+.bild2-Liedman {
+    background-image: url(../img/);
+}
+
+.bild3-Grafikkortpizza {
+    background-image: url(../img/);
+}
+
+.bild4-Annanaspizza {
+    background-image: url(../img/);
+}
+
 footer {
     background-color: #DC3641;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
+
+/* Sökväg till bg-bild:   url(../img/car.png) *//*
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin: 0;
+}
+
+body {
+    background: rgb(27,27,27);
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card{
+    background:white;
+    width: 220px;
+    margin:10px;
+    border-radius: 15px;
+
+}
+.card-image{
+    background-color: aqua;
+    height: 150px;
+    margin-bottom:15px;
+    background-size: cover;
+    border-radius: 15px 15px o o;
+}
+.car-1{
+    background-image: url(../img/car.png)
+}
+.card p{
+    padding: 10px;
+
+}
+.card a{
+    background-color: black;
+    color:white;
+    padding: 15px 20px;
+    display:block;
+    text-align: center;
+    margin: 20px 50px;
+}
+*/
+
+
+/*<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Exempel för cards</title>
+</head>
+<body>
+  <section class="container">
+
+      <div class="card">
+        <div class="card-image car-1"></div>
+        <h2>Title</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam deleniti tempore eveniet consectetur quas iure nostrum, architecto recusandae aspernatur eius iste fugit quos, totam enim? Placeat tempora eveniet incidunt inventore.</p>
+        <a href="">READ MORE</a>
+      </div>
+
+      <div class="card">
+        <div class="card-image car-1"></div>
+        <h2>Title</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur rerum necessitatibus dolor minus eum error repellendus excepturi illo sunt atque laboriosam minima explicabo alias possimus, aliquid doloribus facilis aliquam voluptatibus.</p>
+       <a href="">READ MORE</a>
+      </div>
+      
+      <div class="card">
+        <div class="card-image car-1"></div>
+        <h2>Title</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui, beatae sequi necessitatibus quibusdam esse dolores iure voluptatem quas fuga. Amet, quo. Doloremque alias mollitia, amet neque fugiat soluta aperiam necessitatibus!</p>
+        <a href="">READ MORE</a>
+      </div>
+  </section>
+  
+</body>
+</html>
+*/
